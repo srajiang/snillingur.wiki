@@ -18,6 +18,9 @@
 | -------------   |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
 | name            | string        | not null, indexed         |
+| created_at      | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
+
 
 ### `albums`
 
@@ -27,6 +30,9 @@
 | title           | string        | not null, indexed         |
 | release_date    | string        | not null                  |
 | artist_id       | integer       | not null, foreign key     |
+| created_at      | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
+
 
 ### `songs`
 
@@ -36,6 +42,8 @@
 | title           | string        | not null, indexed         |
 | body            | text          | not null                  |
 | album_id        | integer       | not null, foreign key     |
+| created_at      | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
 
 ### `annotations`
 > An annotation is a piece of content attached to a part of a document. The part of a document that an annotation is attached to is called a referent.
@@ -46,6 +54,8 @@
 | body            | text          | not null                  |
 | referent_id     | integer       | not null, foreign key     |
 | annotator_id    | integer       | not null, foreign key     |
+| created_at      | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
 
 ### `referents`
 > Referents are the sections of a piece of content to which annotations are attached.
@@ -55,3 +65,5 @@
 | id              | integer       | not null, primary key     |
 | fragment        | text          | not null                  |
 | song_id         | integer       | not null                  |
+| created_at      | datetime      | not null                  |
+| updated_at      | datetime      | not null                  |
