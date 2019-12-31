@@ -1,7 +1,8 @@
-## 1
-## 2
-## 3
-## 4
-## 5
-## 6
-## 7
+[ ] New account creation, login, and guest/demo login
+[ ] A production README
+[ ] Hosting on Heroku
+[ ] Songs
+[ ] Annotations
+[ ] Comments
+[ ] Upvotes
+
