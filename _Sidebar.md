@@ -1,1 +1,1 @@
-This is the wiki for the genius app clone. Please use the bulleted legend to view the various design documents related to this project
+This is the wiki for the genius app clone. Please use the bulleted legend to view the various design documents related to this project!
