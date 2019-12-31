@@ -1,6 +1,6 @@
-Welcome to the snillingur wiki!
+## Snillingur Design Documents
 
-# Snillingur Design Documents
+Snillingur Live
 
 * MVP list
 * Schema
