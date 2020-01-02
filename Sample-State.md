@@ -1,1 +1,60 @@
-Work in progress
+```
+{
+entities: {
+    users: {
+      21: {
+        id: 1,
+        username: "beyonsay"
+      },
+      2: {
+        id: 2,
+        username: "seeyah"
+      },
+      8: {
+        id: 3,
+        username: "m&m"
+      }
+    },
+    songs: {
+      3: {
+        title: "It's Oh So Quiet",
+        body: "It's oh so quiet, shh, shh...", //...insert rest of song body here
+        albumId: 99,
+        artistId: 1,
+        annotatorIds: [2, 21]
+      }
+    },
+    annotations: {
+      42: {
+        body: "Bjork was dating [so and so] at the time and this is about him...",
+        referentId: 73,
+        annotatorId: 21
+      },
+      88: {
+        body: "Here Bjork is talking about the ecstatic feeling being newly in
+        love can bring about...",
+        referentId: 73,
+        annotatorId: 21
+      }
+    },
+    referents: {
+      73: {
+        "You've never been so nuts about a guy, you want to laugh you wanna cry"  
+      },
+      71: {
+        "The sky caves in The devil cuts loose"
+      }
+    }
+  },
+    
+  ui: {
+    loading: true/false
+  },
+  errors: {
+    login: ["Incorrect username/password combination"],
+    songForm: ["body cannot be blank"],
+  },
+  session: { currentUserId: 8 }
+}
+```
+ 
