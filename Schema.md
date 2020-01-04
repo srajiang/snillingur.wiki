@@ -44,7 +44,7 @@
 | -------------   |:-------------:| -------------------------:|
 | `id`            | integer       | not null, primary key     |
 | `title`         | string        | not null, indexed         |
-| `body`          | text          | not null                  |
+| `body`          | array         | not null                  |
 | `album_id`      | integer       | not null, foreign key     |
 | `artist_id`     | integer       | not null, foreign key     |
 | `created_at`    | datetime      | not null                  |
@@ -74,9 +74,10 @@
 | column name     | data type     | details                   |
 | -------------   |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
-| fragment        | text          | not null                  |
+| fragment_range  | array         | not null                  |
 | song_id         | integer       | not null                  |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
 
 * `song_id` references `songs`
+* `fragment_range` has the range of keys representing song lines of the referent. 
