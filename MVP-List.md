@@ -1,22 +1,33 @@
 ## MVP Feature List
+
 ### I. Login + User auth
 
 - [ ] Create a new account and direct to user account page
 - [ ] Login to account (demo login)
 
 ### II. Production README
-### II. Hosting on Heroku
-### III. Songs
- - [ ] Add a new song (w/ form redesign)
+
+### III. Hosting on Heroku
+
+### IV. Charts
+ - [ ] View a chart index with top songs (and go to one songs) 
+
+### IV. Songs
  - [ ] View a song page
+ - [ ] View a song detail
+ - [ ] Add a new song (w/ form redesign)
  
-### IV. Annotations
+### V. Annotations
   - [ ] Inspect a referent to view annotations
   - [ ] Add a new annotation
 
-### V. Comments
+### VI. Comments
+  - [ ] Comment on a song page
+  - [ ] Comment on an annotation
 
-### VI. Upvotes
+### VII. Upvotes
+  - [ ] Upvote an annotation
 
-
-***
+### VIII. Responsive Design
+ 
+ 
