@@ -12,22 +12,22 @@
 ### IV. Charts
  - [ ] View a chart index with top songs (and go to one songs) 
 
-### IV. Songs
+### V. Songs
  - [ ] View a song page
  - [ ] View a song detail
  - [ ] Add a new song (w/ form redesign)
  
-### V. Annotations
+### VI. Annotations
   - [ ] Inspect a referent to view annotations
   - [ ] Add a new annotation
 
-### VI. Comments
+### VII. Comments
   - [ ] Comment on a song page
   - [ ] Comment on an annotation
 
-### VII. Upvotes
+### VIII. Upvotes
   - [ ] Upvote an annotation
 
-### VIII. Responsive Design
+### IX. Responsive Design
  
  
