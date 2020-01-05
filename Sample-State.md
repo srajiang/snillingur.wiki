@@ -49,11 +49,13 @@ entities: {
   ui: {
     loading: true/false
   },
+  session: {
+    currUserId: 3
+  },
   errors: {
     login: ["Incorrect username/password combination"],
     songForm: ["body cannot be blank"],
-  },
-  session: { currentUserId: 8 }
+  }
 }
 ```
  
