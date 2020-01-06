@@ -1,5 +1,7 @@
 ## Snillingur Design Documents
 
+Welcome to the wiki for Snillingur, a clone of Genius.com! 
+
 Snillingur Live
 
 * [MVP list](https://github.com/srajiang/snillingur/wiki/MVP-List)
