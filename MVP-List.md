@@ -34,5 +34,5 @@ The MVP of this app recreates the core functionality of Genius: the ability to *
   - [ ] Upvote a comment
 
 ### IX. Responsive Design
-  - Site is responsive to mobile vs. desktop/laptop formats, displaying different formatting of content dependent on media size. 
+  - [ ] Site is responsive to mobile vs. desktop/laptop formats, displaying different formatting of content dependent on media size. 
  
