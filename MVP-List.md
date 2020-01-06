@@ -1,36 +1,36 @@
 ## MVP Feature List
 
 ### Summary
-The MVP of this app recreates the core functionality of Genius: the ability to **view songs**, **contribute interpretations** of certain specific lyrics through annotations and **add to the community of music lovers** via comments on songs + others' interpretations. 
+> The MVP of this app recreates the core functionality of Genius: the ability to **view songs**, **contribute interpretations** of certain specific lyrics through annotations and **add to the community of music lovers** via comments on songs + others' interpretations. 
 
-### I. Login + User auth
+### I. Login + User auth (1/6 - 1/7)
 
 - [ ] Create a new account and direct to user account page
-- [ ] Login to account (demo login)
+- [ ] Login to genius (via demo login)
 
 ### II. Production README
 
 ### III. Hosting on Heroku
 
-### IV. Charts
+### IV. Charts (1/8 - 1/10) 
  - [ ] View a chart index with top songs (and go to each of the songs individual song-pages) 
 
-### V. Songs (CRUD FEATURE #1)
- - [ ] View a song page (R)
- - [ ] View a song detail (R)
- - [ ] Add a new song via new song form (C)
- - [ ] Edit a song's lyrics (U)
-* There is no 'delete' feature for songs. 
+### V. Songs (1/11 - 1/13) 
+ - [ ] [R] View a song page 
+ - [ ] [R] View a song detail
+ - [ ] [C] Add a new song via new song form
+ - [ ] [U] Edit a song's lyrics
+> There is no 'delete' feature for songs. 
  
-### VI. Annotations (CRUD FEATURE #2)
+### VI. Annotations (1/14 - 1/15) 
   - [ ] Inspect a specific lyric (referent) to view annotations (R)
-  - [ ] Add a new annotation (C)
-  - [ ] Update annotation (U)
-  - [ ] Delete annotation (D)
+  - [ ] [C] Add a new annotation 
+  - [ ] [U] Update annotation
+  - [ ] [D] Delete annotation
 
-### VII. Comments (CRUD FEATURE #3, partial)
-  - [ ] Comment on a song directly (C)
-  - [ ] Comment on an annotation of a song lyric. (C)
+### VII. Comments (1/16 - 1/17) 
+  - [ ] [C] Comment on a song directly (C)
+  - [ ] [C] Comment on an annotation of a song lyric. (C)
 
 (optional, not MVP)
 ### VIII. Upvotes
