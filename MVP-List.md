@@ -25,6 +25,7 @@
   - [ ] Comment on a song page
   - [ ] Comment on an annotation
 
+(optional, not MVP)
 ### VIII. Upvotes
   - [ ] Upvote an annotation
 
