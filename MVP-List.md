@@ -1,5 +1,8 @@
 ## MVP Feature List
 
+### Summary
+The MVP of this app recreates the core functionality of Genius: the ability to **view songs**, **contribute interpretations** of certain specific lyrics through annotations and **add to the community of music lovers** via comments on songs + others' interpretations. 
+
 ### I. Login + User auth
 
 - [ ] Create a new account and direct to user account page
