@@ -9,4 +9,4 @@ Snillingur Live
 * [Sample state](https://github.com/srajiang/snillingur/wiki/Sample-State)
 * [Frontend routes and components](https://github.com/srajiang/snillingur/wiki/Frontend-Routes)
 * [Backend routes](https://github.com/srajiang/snillingur/wiki/Backend-Routes)
-* [Learnings] 
+* [Learnings] (https://github.com/srajiang/snillingur/wiki/Dev-Log)
