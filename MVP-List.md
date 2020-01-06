@@ -15,16 +15,24 @@ The MVP of this app recreates the core functionality of Genius: the ability to *
 ### IV. Charts
  - [ ] View a chart index with top songs (and go to each of the songs individual song-pages) 
 
-### V. Songs
- - [ ] View a song page
+### V. Songs (CRUD FEATURE #1)
+ - [ ] View a song page 
+   - [ ] Read
  - [ ] View a song detail
  - [ ] Add a new song via new song form (w/ form redesign)
+   - [ ] Create 
+ - [ ] Edit a song's lyrics
+   - [ ] Update
+* There is no 'delete' feature for songs. 
+
  
-### VI. Annotations
+### VI. Annotations (CRUD FEATURE #2)
   - [ ] Inspect a specific lyric (referent) to view annotations
   - [ ] Add a new annotation.
+  - [ ] Update annotation
+  - [ ] Delete annotation
 
-### VII. Comments
+### VII. Comments (CRUD FEATURE #3)
   - [ ] Comment on a song directly
   - [ ] Comment on an annotation of a song lyric. 
 
