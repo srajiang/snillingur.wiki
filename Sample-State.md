@@ -50,10 +50,10 @@ entities: {
     loading: true/false
   },
   session: {
-    currUserId: 3
+    currentUserId: 3
   },
   errors: {
-    login: ["Incorrect username/password combination"],
+    session: ["Incorrect username/password combination"],
     songForm: ["body cannot be blank"],
   }
 }
