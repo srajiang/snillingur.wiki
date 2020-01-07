@@ -11,21 +11,21 @@
 * `DELETE /api/session` log out
 
 ### `songs`
-* `GET /api/songs/:songId` get song details
+* `GET /api/songs/:song_id` get song details
 * `POST /api/songs/` create a new song
-* `UPDATE /api/songs/:songId` edit a songs lyrics
+* `UPDATE /api/songs/:song_id` edit a songs lyrics
 > There is no delete feature for songs. 
 
 ### `artists`
-* `GET /api/artists/:artistId` get artist details
+* `GET /api/artists/:artist_id` get artist details
 
 ### `artists`
-* `GET /api/albums/:albumId` get album details
+* `GET /api/albums/:album_id` get album details
 
 ### `annotations`
-* `GET /api/annotations/:annotId` get song annotation
+* `GET /api/annotations/:annot_id` get song annotation
 * `POST /api/annotations/` create a song annotation
 
 ### `referents`
-* `GET /api/referents/:refId` get referents
+* `GET /api/referents/:ref_id` get referents
 * `POST /api/referents` create a new referent 
