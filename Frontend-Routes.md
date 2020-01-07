@@ -17,7 +17,7 @@ Frontend components follow the following structure:
        * `AnnotationForm`
        * `AnnotationFragment`
        * `AnnotationDetail`
-* Footer
+* `Footer`
 
 The following routes will render components (and any subcomponents) listed under the main App component. 
 * `/`
