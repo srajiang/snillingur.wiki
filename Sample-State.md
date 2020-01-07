@@ -36,7 +36,7 @@ entities: {
           releaseDate: 1995,
           artistId: 1
       }
-    }
+    },
     annotations: {
       42: {
         body: "Bjork was dating [so and so] at the time and this is about him...",
