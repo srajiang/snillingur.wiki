@@ -24,6 +24,19 @@ entities: {
         annotatorIds: [2, 21]
       }
     },
+    artists: {
+      1: {
+         name: "Bjork",
+         id: 1,
+      }
+    }
+    albums: {
+      99: {
+          title: Post,
+          releaseDate: 1995,
+          artistId: 1
+      }
+    }
     annotations: {
       42: {
         body: "Bjork was dating [so and so] at the time and this is about him...",
