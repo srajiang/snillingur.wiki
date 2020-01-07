@@ -12,10 +12,10 @@
 
 ### III. Hosting on Heroku
 
-### IV. Charts (1/8 - 1/10) 
+### IV. Charts (1/8 - 1/9)
  - [ ] View a chart index with top songs (and go to each of the songs individual song-pages) 
 
-### V. Songs (1/11 - 1/13) 
+### V. Songs (1/10 - 1/13) 
  - [ ] [R] View a song page 
  - [ ] [R] View a song detail
  - [ ] [C] Add a new song via new song form
@@ -32,7 +32,8 @@
   - [ ] [C] Comment on a song directly (C)
   - [ ] [C] Comment on an annotation of a song lyric. (C)
 
-(optional, not MVP)
+## Bonus
+
 ### VIII. Upvotes
   - [ ] Upvote an annotation
   - [ ] Upvote a comment
