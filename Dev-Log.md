@@ -15,4 +15,4 @@
 
 #### CSS Woes p.1 - styling forms
 * Center an absolutely positioned modal to be responsive to 1) modal width and viewport width using left: calc(50% - (put_width_of_modal)px
-* A modal should not be nested inside the dark grey overlay container, as it will take the opacity value you give the overlay container. Spent 25min struggling with this until restructuring the containers in the SessionForm component solved the problem
+* A modal should not be nested inside the dark grey overlay container, as it will take the opacity value you give the overlay container. Spent 25min struggling with this until restructuring the containers in the SessionForm component solved the problem. Helpful site: [4 Reasons Your Z-Index Isn't Working](https://coder-coder.com/z-index-isnt-working/)
