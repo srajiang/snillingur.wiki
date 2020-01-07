@@ -20,7 +20,7 @@
  - [ ] [R] View a song detail
  - [ ] [C] Add a new song via new song form
  - [ ] [U] Edit a song's lyrics
-> There is no 'delete' feature for songs. 
+ - [ ] [D] Delete a song (as the author)
  
 ### VI. Annotations (1/14 - 1/15) 
   - [ ] Inspect a specific lyric (referent) to view annotations (R)
