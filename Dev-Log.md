@@ -1,5 +1,4 @@
 ### 1/6
-
 ***
 
 #### Single Session Form vs. Multiple Forms
@@ -10,3 +9,10 @@
   * Went with presentational component + custom logic to handle differing inputs
   * Added `email_or_user` key to local state which is rendered by the form.
   * Added some custom logic to `update` function allowing both `email_or_user` keys, plus either the relevant `username` or `email` keys to update if the user inputs an email. Used regex to match email. 
+
+### 1/7
+***
+
+#### CSS Woes p.1 - styling forms
+* Center an absolutely positioned modal to be responsive to 1) modal width and viewport width using left: calc(50% - (put_width_of_modal)px
+* A modal should not be nested inside the dark grey overlay container, as it will take the opacity value you give the overlay container. Spent 25min struggling with this until restructuring the containers in the SessionForm component solved the problem
