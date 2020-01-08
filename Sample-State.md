@@ -18,10 +18,10 @@ entities: {
     songs: {
       3: {
         title: "It's Oh So Quiet",
-        body: "It's oh so quiet, shh, shh...", //...insert rest of song body here
-        albumId: 99,
-        artistId: 1,
-        annotatorIds: [2, 21]
+        body: ["It's oh so quiet, shh, shh..."] //...insert rest of song body here
+        album: "Post",
+        artist: "Bjork",
+        about: "Insert about text here"
       }
     },
     artists: {
