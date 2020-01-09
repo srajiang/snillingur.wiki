@@ -41,3 +41,11 @@ serialize :body, Array
 * Also, if using strong params to permit params, make sure to specify the scalar value of the data you are permitting. Found this out the hard way today and consulted the [very useful documentation on Git](https://github.com/rails/strong_parameters). This worked for me: 
 
 `params.permit(:my_column => [])` 
+
+#### Build and test and build and test again?
+
+* Bootstrapped various functions to the window in order to complete testing of the backend route handling for my second set of components (ChartIndex, ChartIndexItems, Song, SongDetail etc). Did this by assigning those functions to the window in my apps "entry file": 
+
+`window.myFunkyFunction = myfunkyFunction`
+
+* Makes me wonder about how Test-Driven-Development cycle can realistically be accomplished by an individual working on a solo project, learning a new set of tools, or even just generally operating under a time crunch. Given that about 75% of my time currently consists of figuring out "what to do". 
