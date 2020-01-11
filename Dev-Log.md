@@ -1,3 +1,10 @@
+### 1/10
+***
+#### Changing a components children's state from the parent using createRef()
+
+* ChartIndex has a child component called the ChartIndexFilter which consists of a dropdown menu. The ChartIndexFilter stores a bit of state to mark whether the dropdown is active or not.
+* Found out that we can use the React create.Ref to access functions from the createFilter component to change it's state from inactive to active when the user clicks away from the element. 
+
 ### 1/9
 
 ***
