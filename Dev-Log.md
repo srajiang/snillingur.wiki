@@ -1,3 +1,12 @@
+### 1/12
+***
+#### CSS Woes Part I: Setting background image using an ActiveStorage Url + React Inline styles
+* React Inline styles are pretty funky. Pass the style attribute an object with k/v pairs corresponding to the property you want to style. React doesn't accept common CSS or SCSS syntax for styles. So `background-image` has it's corresponding React key value backgroundImage, for example. This is what worked for me in the end: 
+
+`<div style={ { backgroundImage: "url(" + props.song.image_url + ")" } }`
+
+* [Helpful StackOverflow post here!](https://stackoverflow.com/questions/39195687/setting-a-backgroundimage-with-react-inline-styles)
+
 ### 1/11
 ***
 #### Chrome Dev Tools Magic: Repainting frames view
