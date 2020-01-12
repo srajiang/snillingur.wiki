@@ -1,3 +1,17 @@
+### 1/11
+***
+#### Chrome Dev Tools Magic: Repainting frames view
+* Was able to use the *paint view* in Chrome dev tools in order to see which components are 'repainting' live. I was trying to to resolve a sneaky bug where the ChartIndex parent component slice of state for currentSelectedGenre was updating but the child node ChartIndexFilter I was expecting to re-render wasn't doing as I expected, even though the change in state affected their state as well (the filter is passed down currentSelectedGenre as props). 
+* Resolution: Realized that in the updateGenre function which sets the updated state in the parent, I was correctly updating the state, and correctly passing the updated props into the child component. However, inside the ChildIndexFilter, I was rendering `this.state.currentSelectedGenre` not `this.props.currentSelectedGenre`. The reason why the currentGenre was not updating was because I was setting the child component's state via the constructor function once
+* Learning: The constructor function runs one time, it doesn't update the state automatically if props change. What does update AND trigger re-renders are the props passed into child components. So your child components should be rendering `this.props.someFeature`.  
+  * Also, at architectural level, I realized it was unnecessary to use the props to set the same state in my child component as in my parent component. Since my parent component was already keeping track of the state one level higher, it was unnecessary to keep track at the level of the child component. I could just use prop threading to have the parent trigger changes in the children. This was a refresher on one of the key design principles of React, _single source of truth_ for state! 
+
+
+#### Using the repainting view
+* `Command + Opt + i` to open Chrome Dev Tools
+* &#8942; --> More tools --> Rendering --> Select "Paint Flashing"
+* Note that the paint view doesn't distinguish renders of components from renders that result from hover effects or animations, so you'll want to temporarily disable any :hover effects you have going in order just to be viewing the component re-render. 
+
 ### 1/10
 ***
 #### Changing a components children's state from the parent using createRef()
@@ -64,7 +78,7 @@ serialize :body, Array
 ***
 
 #### CSS Woes p.1 - styling forms
-* Center an absolutely positioned modal to be responsive to 1) modal width and viewport width using left: calc(50% - (put_width_of_modal)px
+* Center an absolutely positioned modal to be responsive to 1) modal width and viewport width using `left: calc(50% - (put_width_of_modal)px`
 * A modal should not be nested inside the dark grey overlay container, as it will take the opacity value you give the overlay container. Spent 25min struggling with this until restructuring the containers in the SessionForm component solved the problem. Helpful site: [4 Reasons Your Z-Index Isn't Working](https://coder-coder.com/z-index-isnt-working/)
 
 ### 1/6
