@@ -74,7 +74,8 @@
 | column name     | data type     | details                   |
 | -------------   |:-------------:| -------------------------:|
 | id              | integer       | not null, primary key     |
-| fragment_range  | array         | not null                  |
+| fragment_range_start  | array   | not null                  |
+| fragment_range_end  | array     | not null                  |
 | song_id         | integer       | not null                  |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
