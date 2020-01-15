@@ -1,3 +1,31 @@
+### 1/14
+***
+#### Small decisions -> costly outcomes
+
+* Learned a lesson today about how early decisions around configuration and following convention impact/compound as time goes. I realized today that I should have been returning API payloads in the `camelCase` variable style that is convention in Javascript. I made the decision to alter the rails configuration file environment.rb and just hope for the best in terms of my features not breaking. To compound that, I made several other changes such as reseeding my database, all without testing incrementally. So, naturally when everything broke, it was very unclear what was the root cause of each individual breakage. This became a fairly costly mistake in terms of time.
+
+* Outcome: Spent about 1.5hrs today fixing basic features which broke after I changed the jBuilder configuration to automatically convert payload keys from Ruby conventional `snake_case` to `camelCase`.
+
+#### An interesting design feature: Referents 
+
+* My SongPage renders 2 components SongPageLyrics and SongPageAnnotations. SongPageLyrics needs to render lines of a song's lyrics based on whether or not the lyric is included within a "referent". 
+* A referent is a fragment of a song's lyrics which can span +1 lines, to which users of the site attach "annotations". In the backend I have `referents` and `annotations` set up as separate tables in a `has_many`, and `belongs_to` relationship, respectively. My backend returns both referents and annotations that are tied to an individual song.
+* All referents will be highlighted in a gray text, and are interactive; i.e. clicking on the referent triggers an annotation to appear in the SongPageAnnotation component. Therefore we need to keep track of an "active" referent that needs to be stored in the state. 
+
+##### Questions to answer:
+
+* Where does the "active" referent state live? In the SongPage component or the SongPageLyric component?
+* How to set up conditional front-end rendering logic for:
+    * Lines which belong to referents?
+    * Lines which do not belong to referents?
+* How to modify the state of the sibling component SongPageAnnotation when a user clicks a referent?
+
+#### Outcome: 
+* SongPageLyrics stores an activeReferentId in local state, which is updated when a user clicks on a referent.
+* The same function, setCurrReferent which updates the local state, also is responsible for evoking setCurrAnnotation, a function defined inside the SongPage and threaded into SongPageLyrics as props.
+* SongPage in turn stores in local state the activeAnnotationId, which is updated by setCurrAnnotation(). When this state is updated, the props passed down to the SongPageAnnotation component also update, triggering a re-render of the SongPageAnnotation component. Since that component renders EITHER a "currentAnnotation" OR a general About page, it updates accordingly. 
+ 
+
 ### 1/12
 ***
 #### CSS Woes Part I: Setting background image using an ActiveStorage Url + React Inline styles
