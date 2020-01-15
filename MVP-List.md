@@ -23,10 +23,9 @@
  - [ ] [D] Delete a song (as the author)
  
 ### VI. Annotations (1/14 - 1/15) 
-  - [ ] Inspect a specific lyric (referent) to view annotations (R)
+  - [ ] [R] Inspect a specific lyric (referent) to view annotations
   - [ ] [C] Add a new annotation 
   - [ ] [U] Update annotation
-  - [ ] [D] Delete annotation
 
 ### VII. Comments (1/16 - 1/17) 
   - [ ] [C] Comment on a song directly (C)
