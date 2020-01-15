@@ -33,9 +33,9 @@
 
 ## Bonus
 
-### VIII. Upvotes
-  - [ ] Upvote an annotation
-  - [ ] Upvote a comment
+### VIII. Search
+  - [ ] Search for a song and see partial results based on the string you've entered
+  - [ ] Click on the returned results to go to a song page
 
 ### IX. Responsive Design
   - [ ] Site is responsive to mobile vs. desktop/laptop formats, displaying different formatting of content dependent on media size. 
