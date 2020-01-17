@@ -14,18 +14,19 @@
 
 ### IV. Charts (1/8 - 1/9)
  - [ ] View a chart index with top songs (and go to each of the songs individual song-pages) 
-
-### V. Songs (1/10 - 1/13) 
- - [ ] [R] View a song page 
- - [ ] [R] View a song detail
- - [ ] [C] Add a new song via new song form
- - [ ] [U] Edit a song's lyrics
- - [ ] [D] Delete a song (as the author)
+ - [ ] Filter song results by genre and by amount
  
-### VI. Annotations (1/14 - 1/15) 
+### V. Annotations (1/14 - 1/15) 
   - [ ] [R] Inspect a specific lyric (referent) to view annotations
   - [ ] [C] Add a new annotation 
   - [ ] [U] Update annotation
+  - [ ] [D] Delete annotation
+
+### VI. Songs (1/10 - 1/13) 
+ - [ ] [R] View a song page and see it's about description
+ - [ ] [C] Add a new song via new song form
+ - [ ] [U] Edit a song's lyrics
+ - [ ] [D] Delete a song (as the author)
 
 ### VII. Comments (1/16 - 1/17) 
   - [ ] [C] Comment on a song directly (C)
